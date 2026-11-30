@@ -44,3 +44,4 @@ Push this project to GitHub and import it into Vercel, or deploy to another host
 
 ## Added project
 APSCSCL (Andhra Pradesh State Civil Supplies Corporation Limited), July 23, 2026 – September 4, 2026. The portfolio now includes the supplied work summary across Next.js, React.js, TypeScript, JavaScript, Node.js, REST APIs, PostgreSQL, Neo4j Knowledge Graph functionality, Docker, Microsoft Azure, and Git/GitHub.
+# amith-portfolio

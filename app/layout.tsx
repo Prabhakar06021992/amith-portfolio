@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Prabhakar Suvari | Frontend & Full-Stack Developer",
+  title: "Shaik Amith | Non-Voice Process & Backend Operations",
   description:
-    "Portfolio of Prabhakar Suvari, a frontend and full-stack developer specializing in React, Next.js, JavaScript, Node.js, and databases.",
+    "Professional portfolio of Shaik Amith, an MBA graduate seeking opportunities in Non-Voice Process, Backend Operations, data handling, and process support.",
   metadataBase: new URL("https://example.com"),
   openGraph: {
-    title: "Prabhakar Suvari | Developer Portfolio",
-    description: "Building thoughtful, responsive web experiences.",
+    title: "Shaik Amith | Professional Portfolio",
+    description: "Non-Voice Process Executive · Backend Operations · MBA in Human Resources",
     type: "website",
   },
 };
